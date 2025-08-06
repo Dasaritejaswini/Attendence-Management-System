@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Attendance Form</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f3f4f6;
+      padding: 40px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #2c3e50;
+      margin-bottom: 20px;
+    }
+
+    form {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      display: inline-block;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    input, select {
+      padding: 10px;
+      width: 250px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    button {
+      padding: 10px 25px;
+      background: #3498db;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #2980b9;
+    }
+
+    a {
+      text-decoration: none;
+      color: #3498db;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 20px;
+    }
+
+    a:hover {
+      color: #21618c;
+    }
+  </style>
+</head>
+<body>
+  <h2>MARK YOUR ATTENDENCE</h2>
+  <form method="POST">
+    <input type="text" name="roll" placeholder="Enter your Roll No" required><br>
+<input type="text" name="name" placeholder="Enter Your Name" style="text-transform:uppercase;" required>
+<br>
+    <select name="mark" required>
+      <option value="">-- Select Status --</option>
+      <option value="Present">Present</option>
+      <option value="Absent">Absent</option>
+    </select><br>
+    <button type="submit"> Mark Attendance</button>
+  </form><br><br>
+  <a href="{{ url_for('admin') }}"> View Attendance</a>
+</body>
+</html>
+
+
+
+
+
+
